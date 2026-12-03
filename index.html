@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Comunicación — Alexander Loaiza, Mariana Álvarez y Jorge Gutiérrez</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <!-- Cabecera principal con los tres apartados solicitados -->
+  <header class="site-header" id="cabecera">
+    <button type="button" class="brand" id="btn-inicio" aria-label="Volver al inicio del sitio sobre la comunicación">
+      <span class="brand-mark" aria-hidden="true">◈</span>
+      <span class="brand-text">
+        <strong>La Comunicación</strong>
+        <small>Portafolio de formación · Competencia comunicativa</small>
+      </span>
+    </button>
+
+    <button
+      type="button"
+      class="menu-toggle"
+      id="menu-toggle"
+      aria-expanded="false"
+      aria-controls="nav-apartados"
+      aria-label="Abrir menú de navegación"
+    >
+      <span class="menu-bar"></span>
+      <span class="menu-bar"></span>
+      <span class="menu-bar"></span>
+    </button>
+
+    <nav class="main-nav" id="nav-apartados" aria-label="Apartados de los integrantes">
+      <ul class="nav-list" role="tablist">
+        <li role="presentation">
+          <button
+            type="button"
+            class="nav-link is-active"
+            role="tab"
+            id="tab-alexander"
+            aria-selected="true"
+            aria-controls="panel-alexander"
+            data-section="alexander"
+          >
+            Alexander Loaiza
+          </button>
+        </li>
+        <li role="presentation">
+          <button
+            type="button"
+            class="nav-link"
+            role="tab"
+            id="tab-mariana"
+            aria-selected="false"
+            aria-controls="panel-mariana"
+            data-section="mariana"
+          >
+            Mariana Álvarez
+          </button>
+        </li>
+        <li role="presentation">
+          <button
+            type="button"
+            class="nav-link"
+            role="tab"
+            id="tab-jorge"
+            aria-selected="false"
+            aria-controls="panel-jorge"
+            data-section="jorge"
+          >
+            Jorge Gutiérrez
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido-principal">
+    <!-- 1. Portada e Introducción (espacio para redactar con sus propias palabras) -->
+    <section class="hero container hero-grid" id="introduccion" aria-labelledby="titulo-principal">
+      <article class="hero-copy">
+        <span class="eyebrow">Competencia de Comunicación</span>
+        <h1 id="titulo-principal">La <em>Comunicación</em> y su importancia</h1>
+
+        <article class="space-card intro-space" aria-labelledby="titulo-espacio-intro">
+          <header class="space-header">
+            <h2 id="titulo-espacio-intro">Introducción (en sus propias palabras)</h2>
+            <output class="save-badge" id="status-intro" aria-live="polite">Espacio listo para completar</output>
+          </header>
+          <label class="space-label" for="input-introduccion">
+            Escribe con tus propias palabras qué es la comunicación y por qué es importante:
+          </label>
+          <textarea
+            id="input-introduccion"
+            class="space-textarea"
+            rows="6"
+            data-storage-key="intro_comunicacion"
+            data-status-id="status-intro"
+            placeholder="[Espacio para redactar la introducción: explica con tus propias palabras qué es la comunicación, cómo interviene en nuestra vida diaria y cuál es su importancia en la formación y el trabajo en equipo...]"
+          ></textarea>
+        </article>
+
+        <menu class="hero-actions">
+          <li>
+            <button type="button" class="btn btn-primary" data-jump="alexander">Ir a los integrantes</button>
+          </li>
+          <li>
+            <button type="button" class="btn btn-secondary" id="btn-ver-todos">Ver los 3 integrantes juntos</button>
+          </li>
+          <li>
+            <button type="button" class="btn btn-secondary" id="btn-export-summary">Exportar contenido (.txt)</button>
+          </li>
+        </menu>
+      </article>
+
+      <aside class="hero-card" aria-label="Mapa de secciones del sitio">
+        <h2>Contenido del sitio</h2>
+        <ol class="overview-list">
+          <li>
+            <a class="overview-item" href="#introduccion">
+              <span class="badge">01</span>
+              <span>
+                <strong>Introducción propia</strong>
+                <small>Qué es la comunicación y su importancia</small>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="overview-item" href="#tematica-formacion">
+              <span class="badge">02</span>
+              <span>
+                <strong>Temática vista en formación</strong>
+                <small>Espacios para registrar los temas vistos</small>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="overview-item" href="#reto-tipos-comunicacion">
+              <span class="badge">03</span>
+              <span>
+                <strong>Reto: Tipos de comunicación</strong>
+                <small>Espacio para la reflexión del reto</small>
+              </span>
+            </a>
+          </li>
+          <li>
+            <button type="button" class="overview-item" data-jump="alexander">
+              <span class="badge">04</span>
+              <span>
+                <strong>Integrantes y evidencias</strong>
+                <small>Descripción, trabajos y reflexión trimestral</small>
+              </span>
+            </button>
+          </li>
+          <li>
+            <a class="overview-item" href="#apartado-archivos">
+              <span class="badge">05</span>
+              <span>
+                <strong>Archivos e imágenes</strong>
+                <small>Subir, descargar y gestionar galería</small>
+              </span>
+            </a>
+          </li>
+        </ol>
+      </aside>
+    </section>
+
+    <!-- 2. Temática vista en formación -->
+    <section class="container portfolio-section" id="tematica-formacion" aria-labelledby="titulo-tematica">
+      <header class="section-header section-header-row">
+        <hgroup>
+          <span class="section-tag">Proceso formativo</span>
+          <h2 id="titulo-tematica">Temática vista en formación</h2>
+          <p>
+            Espacios destinados para agregar los temas, conceptos y aprendizajes desarrollados durante la formación sobre comunicación.
+          </p>
+        </hgroup>
+        <button type="button" class="btn btn-secondary" id="btn-add-topic">+ Añadir espacio de tema</button>
+      </header>
+
+      <ol class="topics-grid" id="topics-list" aria-label="Espacios para temáticas vistas en formación">
+        <!-- Generado dinámicamente por script.js sin ningún div -->
+      </ol>
+    </section>
+
+    <!-- 3. Reflexión del reto puesto en formación: TIPOS DE COMUNICACIÓN -->
+    <section class="container portfolio-section" id="reto-tipos-comunicacion" aria-labelledby="titulo-reto">
+      <header class="section-header">
+        <span class="section-tag">Actividad de formación</span>
+        <h2 id="titulo-reto">Reflexión del reto: Tipos de Comunicación</h2>
+        <p>
+          Espacio para documentar el reto planteado en formación sobre el tema <strong>Tipos de Comunicación</strong> y la reflexión del equipo.
+        </p>
+      </header>
+
+      <section class="interactive-box challenge-grid" aria-label="Espacios para el reto Tipos de Comunicación">
+        <article class="space-card">
+          <header class="space-header">
+            <h3>Descripción del reto</h3>
+            <output class="save-badge" id="status-reto-desc" aria-live="polite">Espacio listo para completar</output>
+          </header>
+          <label class="space-label" for="input-reto-desc">
+            ¿En qué consistió el reto puesto en formación?
+          </label>
+          <textarea
+            id="input-reto-desc"
+            class="space-textarea"
+            rows="4"
+            data-storage-key="reto_descripcion"
+            data-status-id="status-reto-desc"
+            placeholder="[Espacio para describir la consigna, dinámica o actividad del reto sobre Tipos de Comunicación...]"
+          ></textarea>
+        </article>
+
+        <article class="space-card">
+          <header class="space-header">
+            <h3>Tipos de comunicación trabajados</h3>
+            <output class="save-badge" id="status-reto-tipos" aria-live="polite">Espacio listo para completar</output>
+          </header>
+          <label class="space-label" for="input-reto-tipos">
+            Enumera o resume los tipos de comunicación abordados en el reto:
+          </label>
+          <textarea
+            id="input-reto-tipos"
+            class="space-textarea"
+            rows="4"
+            data-storage-key="reto_tipos"
+            data-status-id="status-reto-tipos"
+            placeholder="[Espacio para agregar los tipos de comunicación analizados (verbal, no verbal, escrita, asertiva, etc.) y cómo se aplicaron...]"
+          ></textarea>
+        </article>
+
+        <article class="space-card challenge-reflection-full">
+          <header class="space-header">
+            <h3>Reflexión sobre el reto «Tipos de Comunicación»</h3>
+            <output class="save-badge" id="status-reto-reflexion" aria-live="polite">Espacio listo para completar</output>
+          </header>
+          <label class="space-label" for="input-reto-reflexion">
+            Conclusiones y reflexión del grupo frente al reto realizado:
+          </label>
+          <textarea
+            id="input-reto-reflexion"
+            class="space-textarea"
+            rows="5"
+            data-storage-key="reto_reflexion"
+            data-status-id="status-reto-reflexion"
+            placeholder="[Espacio para escribir la reflexión del reto: dificultades encontradas, aprendizajes logrados y cómo influyen los tipos de comunicación en la convivencia y el entorno laboral...]"
+          ></textarea>
+        </article>
+      </section>
+    </section>
+
+    <!-- Barra de control para los 3 apartados de la cabecera -->
+    <nav class="container view-toolbar" aria-label="Controles de apartado de integrantes">
+      <p class="view-status" id="view-status">
+        Mostrando apartado: <strong>Alexander Loaiza</strong>
+      </p>
+      <menu class="view-controls">
+        <li>
+          <button type="button" class="chip-btn" id="btn-prev" aria-label="Integrante anterior">← Anterior</button>
+        </li>
+        <li>
+          <button type="button" class="chip-btn" id="btn-next" aria-label="Siguiente integrante">Siguiente →</button>
+        </li>
+      </menu>
+    </nav>
+
+    <!-- APARTADO 1 DE LA CABECERA: Alexander Loaiza -->
+    <section
+      class="topic-section container"
+      id="panel-alexander"
+      role="tabpanel"
+      aria-labelledby="tab-alexander"
+      data-panel="alexander"
+    >
+      <header class="section-header member-banner">
+        <span class="member-avatar" aria-hidden="true">AL</span>
+        <hgroup>
+          <span class="section-tag">Integrante 01</span>
+          <h2>Alexander Loaiza</h2>
+          <p>Espacios para la descripción personal, evidencias de trabajos y reflexión de cierre de trimestre.</p>
+        </hgroup>
+      </header>
+
+      <section class="member-grid" aria-label="Espacios de Alexander Loaiza">
+        <article class="space-card">
+          <header class="space-header">
+            <h3>Descripción del integrante</h3>
+            <output class="save-badge" id="status-desc-alexander" aria-live="polite">Espacio listo para completar</output>
+          </header>
+          <label class="space-label" for="input-desc-alexander">
+            Presentación, rol en el equipo, habilidades e intereses:
+          </label>
+          <textarea
+            id="input-desc-alexander"
+            class="space-textarea"
+            rows="5"
+            data-storage-key="desc_alexander"
+            data-status-id="status-desc-alexander"
+            placeholder="[Espacio para agregar la descripción de Alexander Loaiza...]"
+          ></textarea>
+        </article>
+
+        <article class="space-card">
+          <header class="space-header">
+            <h3>Reflexión del aprendiz (fin de trimestre)</h3>
+            <output class="save-badge" id="status-refl-alexander" aria-live="polite">Espacio listo para completar</output>
+          </header>
+          <label class="space-label" for="input-refl-alexander">
+            Lo aprendido significativamente de la competencia al finalizar el trimestre:
+          </label>
+          <textarea
+            id="input-refl-alexander"
+            class="space-textarea"
+            rows="5"
+            data-storage-key="refl_alexander"
+            data-status-id="status-refl-alexander"
+            placeholder="[Espacio para la reflexión de Alexander Loaiza sobre lo aprendido significativamente en la competencia al finalizar el trimestre...]"
+          ></textarea>
+        </article>
+
+        <article class="space-card member-evidence-card">
+          <header class="space-header">
+            <h3>Evidencia de los trabajos de Alexander Loaiza</h3>
+            <output class="count-pill" id="ev-count-alexander">0 evidencias</output>
+          </header>
+
+          <label class="space-label" for="input-ev-note-alexander">
+            Espacio para describir o resumir las evidencias realizadas:
+          </label>
+          <textarea
+            id="input-ev-note-alexander"
+            class="space-textarea"
+            rows="3"
+            data-storage-key="ev_note_alexander"
+            data-status-id="status-ev-note-alexander"
+            placeholder="[Espacio para describir las evidencias, actividades o enlaces de los trabajos de Alexander Loaiza...]"
+          ></textarea>
+          <output class="save-badge inline-badge" id="status-ev-note-alexander" aria-live="polite">Espacio listo para completar</output>
+
+          <form class="evidence-form" data-member-evidence-form="alexander">
+            <fieldset class="evidence-fieldset">
+              <legend>Adjuntar evidencia (enlace o archivo/imagen)</legend>
+              <label class="field-group">
+                <span>Título de la evidencia</span>
+                <input type="text" name="title" maxlength="90" placeholder="Ej. Taller tipos de comunicación" required />
+              </label>
+              <label class="field-group">
+                <span>Enlace opcional (Drive, Canva, documento...)</span>
+                <input type="url" name="url" placeholder="https://..." />
+              </label>
+              <label class="field-group">
+                <span>O adjuntar archivo / imagen desde tu dispositivo</span>
+                <input type="file" name="file" />
+              </label>
+              <button type="submit" class="btn btn-primary">Agregar evidencia</button>
+            </fieldset>
+          </form>
+
+          <ul class="evidence-list" id="ev-list-alexander" aria-label="Lista de evidencias de Alexander Loaiza"></ul>
+        </article>
+      </section>
+    </section>
+
+    <!-- APARTADO 2 DE LA CABECERA: Mariana Álvarez -->
+    <section
+      class="topic-section container"
+      id="panel-mariana"
+      role="tabpanel"
+      aria-labelledby="tab-mariana"
+      data-panel="mariana"
+      hidden
+    >
+      <header class="section-header member-banner">
+        <span class="member-avatar" aria-hidden="true">MÁ</span>
+        <hgroup>
+          <span class="section-tag">Integrante 02</span>
+          <h2>Mariana Álvarez</h2>
+          <p>Espacios para la descripción personal, evidencias de trabajos y reflexión de cierre de trimestre.</p>
+        </hgroup>
+      </header>
+
+      <section class="member-grid" aria-label="Espacios de Mariana Álvarez">
+        <article class="space-card">
+          <header class="space-header">
+            <h3>Descripción del integrante</h3>
+            <output class="save-badge" id="status-desc-mariana" aria-live="polite">Espacio listo para completar</output>
+          </header>
+          <label class="space-label" for="input-desc-mariana">
+            Presentación, rol en el equipo, habilidades e intereses:
+          </label>
+          <textarea
+            id="input-desc-mariana"
+            class="space-textarea"
+            rows="5"
+            data-storage-key="desc_mariana"
+            data-status-id="status-desc-mariana"
+            placeholder="[Espacio para agregar la descripción de Mariana Álvarez...]"
+          ></textarea>
+        </article>
+
+        <article class="space-card">
+          <header class="space-header">
+            <h3>Reflexión del aprendiz (fin de trimestre)</h3>
+            <output class="save-badge" id="status-refl-mariana" aria-live="polite">Espacio listo para completar</output>
+          </header>
+          <label class="space-label" for="input-refl-mariana">
+            Lo aprendido significativamente de la competencia al finalizar el trimestre:
+          </label>
+          <textarea
+            id="input-refl-mariana"
+            class="space-textarea"
+            rows="5"
+            data-storage-key="refl_mariana"
+            data-status-id="status-refl-mariana"
+            placeholder="[Espacio para la reflexión de Mariana Álvarez sobre lo aprendido significativamente en la competencia al finalizar el trimestre...]"
+          ></textarea>
+        </article>
+
+        <article class="space-card member-evidence-card">
+          <header class="space-header">
+            <h3>Evidencia de los trabajos de Mariana Álvarez</h3>
+            <output class="count-pill" id="ev-count-mariana">0 evidencias</output>
+          </header>
+
+          <label class="space-label" for="input-ev-note-mariana">
+            Espacio para describir o resumir las evidencias realizadas:
+          </label>
+          <textarea
+            id="input-ev-note-mariana"
+            class="space-textarea"
+            rows="3"
+            data-storage-key="ev_note_mariana"
+            data-status-id="status-ev-note-mariana"
+            placeholder="[Espacio para describir las evidencias, actividades o enlaces de los trabajos de Mariana Álvarez...]"
+          ></textarea>
+          <output class="save-badge inline-badge" id="status-ev-note-mariana" aria-live="polite">Espacio listo para completar</output>
+
+          <form class="evidence-form" data-member-evidence-form="mariana">
+            <fieldset class="evidence-fieldset">
+              <legend>Adjuntar evidencia (enlace o archivo/imagen)</legend>
+              <label class="field-group">
+                <span>Título de la evidencia</span>
+                <input type="text" name="title" maxlength="90" placeholder="Ej. Infografía comunicación asertiva" required />
+              </label>
+              <label class="field-group">
+                <span>Enlace opcional (Drive, Canva, documento...)</span>
+                <input type="url" name="url" placeholder="https://..." />
+              </label>
+              <label class="field-group">
+                <span>O adjuntar archivo / imagen desde tu dispositivo</span>
+                <input type="file" name="file" />
+              </label>
+              <button type="submit" class="btn btn-primary">Agregar evidencia</button>
+            </fieldset>
+          </form>
+
+          <ul class="evidence-list" id="ev-list-mariana" aria-label="Lista de evidencias de Mariana Álvarez"></ul>
+        </article>
+      </section>
+    </section>
+
+    <!-- APARTADO 3 DE LA CABECERA: Jorge Gutiérrez -->
+    <section
+      class="topic-section container"
+      id="panel-jorge"
+      role="tabpanel"
+      aria-labelledby="tab-jorge"
+      data-panel="jorge"
+      hidden
+    >
+      <header class="section-header member-banner">
+        <span class="member-avatar" aria-hidden="true">JG</span>
+        <hgroup>
+          <span class="section-tag">Integrante 03</span>
+          <h2>Jorge Gutiérrez</h2>
+          <p>Espacios para la descripción personal, evidencias de trabajos y reflexión de cierre de trimestre.</p>
+        </hgroup>
+      </header>
+
+      <section class="member-grid" aria-label="Espacios de Jorge Gutiérrez">
+        <article class="space-card">
+          <header class="space-header">
+            <h3>Descripción del integrante</h3>
+            <output class="save-badge" id="status-desc-jorge" aria-live="polite">Espacio listo para completar</output>
+          </header>
+          <label class="space-label" for="input-desc-jorge">
+            Presentación, rol en el equipo, habilidades e intereses:
+          </label>
+          <textarea
+            id="input-desc-jorge"
+            class="space-textarea"
+            rows="5"
+            data-storage-key="desc_jorge"
+            data-status-id="status-desc-jorge"
+            placeholder="[Espacio para agregar la descripción de Jorge Gutiérrez...]"
+          ></textarea>
+        </article>
+
+        <article class="space-card">
+          <header class="space-header">
+            <h3>Reflexión del aprendiz (fin de trimestre)</h3>
+            <output class="save-badge" id="status-refl-jorge" aria-live="polite">Espacio listo para completar</output>
+          </header>
+          <label class="space-label" for="input-refl-jorge">
+            Lo aprendido significativamente de la competencia al finalizar el trimestre:
+          </label>
+          <textarea
+            id="input-refl-jorge"
+            class="space-textarea"
+            rows="5"
+            data-storage-key="refl_jorge"
+            data-status-id="status-refl-jorge"
+            placeholder="[Espacio para la reflexión de Jorge Gutiérrez sobre lo aprendido significativamente en la competencia al finalizar el trimestre...]"
+          ></textarea>
+        </article>
+
+        <article class="space-card member-evidence-card">
+          <header class="space-header">
+            <h3>Evidencia de los trabajos de Jorge Gutiérrez</h3>
+            <output class="count-pill" id="ev-count-jorge">0 evidencias</output>
+          </header>
+
+          <label class="space-label" for="input-ev-note-jorge">
+            Espacio para describir o resumir las evidencias realizadas:
+          </label>
+          <textarea
+            id="input-ev-note-jorge"
+            class="space-textarea"
+            rows="3"
+            data-storage-key="ev_note_jorge"
+            data-status-id="status-ev-note-jorge"
+            placeholder="[Espacio para describir las evidencias, actividades o enlaces de los trabajos de Jorge Gutiérrez...]"
+          ></textarea>
+          <output class="save-badge inline-badge" id="status-ev-note-jorge" aria-live="polite">Espacio listo para completar</output>
+
+          <form class="evidence-form" data-member-evidence-form="jorge">
+            <fieldset class="evidence-fieldset">
+              <legend>Adjuntar evidencia (enlace o archivo/imagen)</legend>
+              <label class="field-group">
+                <span>Título de la evidencia</span>
+                <input type="text" name="title" maxlength="90" placeholder="Ej. Exposición oral o ensayo" required />
+              </label>
+              <label class="field-group">
+                <span>Enlace opcional (Drive, Canva, documento...)</span>
+                <input type="url" name="url" placeholder="https://..." />
+              </label>
+              <label class="field-group">
+                <span>O adjuntar archivo / imagen desde tu dispositivo</span>
+                <input type="file" name="file" />
+              </label>
+              <button type="submit" class="btn btn-primary">Agregar evidencia</button>
+            </fieldset>
+          </form>
+
+          <ul class="evidence-list" id="ev-list-jorge" aria-label="Lista de evidencias de Jorge Gutiérrez"></ul>
+        </article>
+      </section>
+    </section>
+
+    <!-- APARTADO: Subir y descargar archivos -->
+    <section class="container resource-section" id="apartado-archivos" aria-labelledby="titulo-archivos">
+      <header class="section-header">
+        <span class="section-tag">Recursos compartidos</span>
+        <h2 id="titulo-archivos">Subir y descargar archivos</h2>
+        <p>
+          Sube documentos, guías, presentaciones o trabajos sobre la comunicación y descárgalos en cualquier momento.
+        </p>
+      </header>
+
+      <section class="interactive-box resource-grid" aria-label="Gestor de archivos">
+        <form class="upload-panel" id="file-upload-form">
+          <fieldset class="upload-fieldset">
+            <legend>Añadir archivos al repositorio</legend>
+
+            <label class="dropzone" id="file-dropzone" for="file-input">
+              <strong class="dropzone-title">Arrastra tus archivos aquí o haz clic para seleccionarlos</strong>
+              <small class="dropzone-hint">Admite PDF, Word, texto, presentaciones, hojas de cálculo y otros documentos.</small>
+              <input type="file" id="file-input" class="visually-hidden-input" multiple />
+            </label>
+
+            <label class="field-group">
+              <span>Nota o descripción opcional (para los archivos que subas ahora)</span>
+              <input
+                type="text"
+                id="file-note-input"
+                maxlength="120"
+                placeholder="Ej. Evidencia del reto de comunicación"
+              />
+            </label>
+
+            <menu class="upload-actions">
+              <li>
+                <label class="btn btn-primary" for="file-input">Seleccionar archivos</label>
+              </li>
+              <li>
+                <button type="button" class="btn btn-secondary" id="btn-clear-uploaded-files">
+                  Limpiar archivos subidos
+                </button>
+              </li>
+            </menu>
+
+            <p class="status-feedback" id="file-status" role="status" aria-live="polite"></p>
+          </fieldset>
+        </form>
+
+        <section class="repository-panel" aria-labelledby="titulo-lista-archivos">
+          <header class="panel-header-inline">
+            <h3 id="titulo-lista-archivos">Archivos disponibles</h3>
+            <output class="count-pill" id="file-count">0 archivos</output>
+          </header>
+
+          <ul class="file-list" id="file-list">
+            <!-- Rellenado dinámicamente por script.js -->
+          </ul>
+        </section>
+      </section>
+    </section>
+
+    <!-- APARTADO: Añadir imágenes -->
+    <section class="container resource-section" id="apartado-imagenes" aria-labelledby="titulo-imagenes">
+      <header class="section-header">
+        <span class="section-tag">Galería visual</span>
+        <h2 id="titulo-imagenes">Añadir y explorar imágenes</h2>
+        <p>
+          Agrega fotografías, infografías, mapas conceptuales o capturas de evidencias con su pie de foto.
+        </p>
+      </header>
+
+      <section class="interactive-box" aria-label="Gestor y galería de imágenes">
+        <form class="image-upload-form" id="image-upload-form">
+          <fieldset class="upload-fieldset image-controls-grid">
+            <legend>Agregar nuevas imágenes a la galería</legend>
+
+            <label class="dropzone dropzone-compact" id="image-dropzone" for="image-input">
+              <strong class="dropzone-title">Suelta imágenes aquí o haz clic para buscarlas</strong>
+              <small class="dropzone-hint">Formatos compatibles: PNG, JPG, WEBP, GIF o SVG.</small>
+              <input type="file" id="image-input" class="visually-hidden-input" accept="image/*" multiple />
+            </label>
+
+            <section class="image-meta-controls" aria-label="Detalles de la imagen">
+              <label class="field-group">
+                <span>Título o pie de foto (opcional)</span>
+                <input
+                  type="text"
+                  id="image-caption-input"
+                  maxlength="100"
+                  placeholder="Ej. Evidencia fotográfica del reto grupal"
+                />
+              </label>
+
+              <label class="field-group">
+                <span>O añadir mediante enlace (URL de imagen)</span>
+                <input
+                  type="url"
+                  id="image-url-input"
+                  placeholder="https://ejemplo.com/imagen.png"
+                />
+              </label>
+
+              <menu class="upload-actions">
+                <li>
+                  <label class="btn btn-primary" for="image-input">Subir imágenes</label>
+                </li>
+                <li>
+                  <button type="submit" class="btn btn-secondary">Añadir desde URL</button>
+                </li>
+              </menu>
+            </section>
+          </fieldset>
+
+          <p class="status-feedback" id="image-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <header class="panel-header-inline gallery-header">
+          <h3>Galería de imágenes</h3>
+          <output class="count-pill" id="image-count">0 imágenes</output>
+        </header>
+
+        <ul class="gallery-grid" id="image-gallery">
+          <!-- Rellenado dinámicamente por script.js -->
+        </ul>
+      </section>
+    </section>
+  </main>
+
+  <dialog class="image-modal" id="image-modal" aria-labelledby="modal-image-title">
+    <header class="modal-header">
+      <h3 id="modal-image-title">Vista previa de imagen</h3>
+      <button type="button" class="chip-btn" id="modal-close" aria-label="Cerrar vista previa">Cerrar ✕</button>
+    </header>
+    <figure class="modal-figure">
+      <img id="modal-image" src="" alt="" />
+      <figcaption id="modal-caption"></figcaption>
+    </figure>
+  </dialog>
+
+  <footer class="site-footer">
+    <p>
+      <strong>La Comunicación</strong> — Sitio en HTML semántico, CSS y JavaScript.
+    </p>
+    <nav aria-label="Navegación de pie de página">
+      <ul class="footer-links">
+        <li><a class="footer-jump" href="#introduccion">Introducción</a></li>
+        <li><a class="footer-jump" href="#tematica-formacion">Temática</a></li>
+        <li><a class="footer-jump" href="#reto-tipos-comunicacion">Reto</a></li>
+        <li><button type="button" class="footer-jump" data-jump="alexander">Alexander Loaiza</button></li>
+        <li><button type="button" class="footer-jump" data-jump="mariana">Mariana Álvarez</button></li>
+        <li><button type="button" class="footer-jump" data-jump="jorge">Jorge Gutiérrez</button></li>
+        <li><a class="footer-jump" href="#apartado-archivos">Archivos</a></li>
+        <li><a class="footer-jump" href="#apartado-imagenes">Imágenes</a></li>
+      </ul>
+    </nav>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
